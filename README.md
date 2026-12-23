@@ -6,6 +6,16 @@
 
 A beginner DIY perfume recipe inspired by the publicly known notes of Santal 33 — sandalwood, cardamom, iris, violet, ambrox, leather, papyrus and cedar — with grams for a 100 gram batch, maceration steps, curing time and a patch-test warning. The program writes the recipe to `/output/entry.txt`. Weigh ingredients on a 0.01 g scale rather than counting drops.
 
+## Scaling down
+
+The recipe is written for a 100 g batch because the smallest line
+(violet leaf absolute, 0.6 g) is easy to weigh accurately at that size.
+For a first test, halve every gram amount to make 50 g, or divide by
+four for a 25 g trial — keep the proportions identical and still weigh
+on a 0.01 g scale. Below 25 g the violet leaf and cardamom amounts get
+too small to measure reliably, so the balance will drift. Whatever
+the batch size, the maceration and resting time stays the same.
+
 ## Run it
 
 ```sh
